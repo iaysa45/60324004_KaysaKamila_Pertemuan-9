@@ -46,9 +46,6 @@ class KategoriController extends Controller
         ];
     }
 
-    /**
-     * Data buku per kategori (simulasi relasi).
-     */
     private function getBukuByKategori(int $kategoriId): array
     {
         $data = [
@@ -88,9 +85,6 @@ class KategoriController extends Controller
         return $data[$kategoriId] ?? [];
     }
 
-    // ════════════════════════════════════════════════
-    //  index() — Tampilkan semua kategori
-    // ════════════════════════════════════════════════
     public function index()
     {
         $kategori_list = $this->getKategoriData();
@@ -98,17 +92,12 @@ class KategoriController extends Controller
         return view('kategori.index', compact('kategori_list'));
     }
 
-    // ════════════════════════════════════════════════
-    //  show($id) — Detail satu kategori + daftar buku
-    // ════════════════════════════════════════════════
     public function show($id)
     {
         $semua = $this->getKategoriData();
 
-        // Cari kategori berdasarkan ID
         $kategori = collect($semua)->firstWhere('id', (int) $id);
 
-        // Jika tidak ditemukan, redirect ke index dengan pesan error
         if (! $kategori) {
             return redirect()->route('kategori.index')
                              ->with('error', "Kategori dengan ID {$id} tidak ditemukan.");
@@ -119,9 +108,6 @@ class KategoriController extends Controller
         return view('kategori.show', compact('kategori', 'buku_list'));
     }
 
-    // ════════════════════════════════════════════════
-    //  search($keyword) — Filter kategori by keyword
-    // ════════════════════════════════════════════════
     public function search($keyword)
     {
         $semua   = $this->getKategoriData();

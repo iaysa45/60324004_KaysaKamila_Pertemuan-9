@@ -43,7 +43,6 @@
 
 @section('content')
 
-{{-- ── Search Bar ── --}}
 <div class="mb-4">
     <form id="searchForm" style="display:flex;gap:.5rem;max-width:420px">
         <input type="text" id="kwInput" class="form-control"
@@ -54,7 +53,6 @@
     </form>
 </div>
 
-{{-- ── Result Count ── --}}
 <div class="mb-3">
     @if (count($hasil) > 0)
         <p class="text-muted mb-0">
@@ -64,7 +62,6 @@
     @endif
 </div>
 
-{{-- ── Results ── --}}
 @if (count($hasil) > 0)
     <div class="row g-3">
         @foreach ($hasil as $kategori)
@@ -91,7 +88,6 @@
     </div>
 
 @else
-    {{-- ── Empty State ── --}}
     <div class="empty-state">
         <i class="bi bi-search"></i>
         <h4>Kategori tidak ditemukan</h4>

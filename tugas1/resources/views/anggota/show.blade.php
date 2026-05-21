@@ -67,11 +67,7 @@
 
 @section('content')
 <div class="row g-4">
-
-    {{-- ── Left Column: Profile ── --}}
     <div class="col-lg-4">
-
-        {{-- Membership Card Visual --}}
         <div class="membership-card mb-3">
             <div style="font-size:.75rem; opacity:.6; text-transform:uppercase; letter-spacing:1px;">SiPustaka</div>
             <div class="card-nama">{{ $anggota['nama'] }}</div>
@@ -85,13 +81,11 @@
             </div>
         </div>
 
-        {{-- Back Button --}}
         <a href="{{ route('anggota.index') }}" class="btn btn-outline-secondary w-100">
             <i class="bi bi-arrow-left me-2"></i>Kembali ke Daftar Anggota
         </a>
     </div>
 
-    {{-- ── Right Column: Detail Info ── --}}
     <div class="col-lg-8">
         <div class="card shadow-sm">
             <div class="card-header">

@@ -1,7 +1,5 @@
 @extends('layouts.app')
-
 @section('title', 'Kategori — ' . $kategori['nama'])
-
 @section('page-title', $kategori['nama'])
 
 @section('breadcrumb')
@@ -36,7 +34,6 @@
 @section('content')
 <div class="row g-4">
 
-    {{-- ── Info Kategori ── --}}
     <div class="col-lg-4">
         <div class="card shadow-sm mb-3">
             <div class="card-header"><i class="bi bi-tag me-2"></i>Informasi Kategori</div>
@@ -60,7 +57,6 @@
         </a>
     </div>
 
-    {{-- ── Daftar Buku ── --}}
     <div class="col-lg-8">
         <div class="card shadow-sm">
             <div class="card-header d-flex align-items-center justify-content-between">

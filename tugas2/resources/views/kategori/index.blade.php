@@ -1,9 +1,6 @@
 @extends('layouts.app')
-
 @section('title', 'Kategori Buku')
-
 @section('page-title', 'Kategori Buku')
-
 @section('breadcrumb')
     <li class="breadcrumb-item active">Kategori</li>
 @endsection
@@ -50,7 +47,6 @@
         display: inline-block;
     }
 
-    /* Icon color schemes */
     .ic-blue   { background:#dbeafe; color:#1d4ed8; }
     .ic-green  { background:#d1fae5; color:#065f46; }
     .ic-purple { background:#ede9fe; color:#5b21b6; }
@@ -64,18 +60,16 @@
 
 @section('content')
 
-{{-- ── Search Bar ── --}}
 <div class="search-row">
-    <form action="{{ route('kategori.search', '') }}" method="GET" id="searchForm">
-        <input type="text" name="keyword" id="kwInput" class="form-control"
-               placeholder="Cari kategori buku…" value="{{ request('keyword') }}">
-        <button type="submit" class="btn btn-primary-custom px-4">
-            <i class="bi bi-search"></i>
+    <form action="{{ url('/kategori/search') }}" method="GET">
+        <input type="text" name="keyword" class="form-control"
+               placeholder="Cari kategori buku...">
+        <button type="submit" class="btn btn-primary-custom">
+            Cari
         </button>
     </form>
 </div>
 
-{{-- ── Cards Grid ── --}}
 @php
     $icons = [
         ['class' => 'ic-blue',   'icon' => 'bi-code-slash'],

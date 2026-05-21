@@ -1,7 +1,5 @@
 @extends('layouts.app')
-
 @section('title', 'Daftar Anggota Perpustakaan')
-
 @section('page-title', 'Daftar Anggota Perpustakaan')
 
 @section('breadcrumb')
@@ -55,7 +53,6 @@
 
 @section('content')
 
-{{-- ── Stat Cards ── --}}
 <div class="row g-3 mb-4">
     <div class="col-sm-4">
         <div class="stat-card">
@@ -86,7 +83,6 @@
     </div>
 </div>
 
-{{-- ── Table Card ── --}}
 <div class="card shadow-sm">
     <div class="card-header d-flex align-items-center justify-content-between">
         <span><i class="bi bi-table me-2"></i>Data Anggota</span>
